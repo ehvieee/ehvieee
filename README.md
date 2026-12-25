@@ -10,7 +10,7 @@
 
 <h3 align="left">Contact Information:</h3>
 
-- ✉️ jhwen426@gmail.com
+- ✉️ eviehwen@gmail.com
 - 🔗 [LinkedIn](https://www.linkedin.com/in/hao-wen-650782206/)
 
 
